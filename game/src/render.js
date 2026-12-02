@@ -185,6 +185,10 @@ const Render = {
     ctx.fillStyle = PALETTE.gold;
     ctx.font = 'bold 24px "Courier New", monospace';
     ctx.fillText(String(World.wave), CFG.width - 16, 40);
+    // Wave progress: kills toward the next wave, so the player can see the goal.
+    ctx.fillStyle = PALETTE.hudDim;
+    ctx.font = 'bold 13px "Courier New", monospace';
+    ctx.fillText('KILLS ' + World.killsThisWave + '/' + CFG.waveAsteroidQuota, CFG.width - 16, 68);
     // Combo meter.
     if (World.combo > 1) {
       ctx.textAlign = 'center';
