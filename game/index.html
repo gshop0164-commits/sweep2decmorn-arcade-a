@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Salvage — Arcade</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Courier New", monospace; }
+  #wrap { text-align: center; }
+  canvas { display: block; width: min(96vw, 960px); height: auto; border: 3px solid #2de2ff; border-radius: 8px; background: #05060f; box-shadow: 0 0 32px rgba(45, 226, 255, 0.35); image-rendering: auto; }
+  #hint { color: #8fa3c8; font-size: 13px; margin-top: 10px; letter-spacing: 1px; }
+  #hint b { color: #ffd23f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="hint">ARROWS / WASD move &nbsp;•&nbsp; <b>SPACE</b> or CLICK shoot &nbsp;•&nbsp; <b>P</b> pause &nbsp;•&nbsp; <b>R</b> restart</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/input.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
